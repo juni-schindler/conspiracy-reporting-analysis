@@ -1,10 +1,8 @@
-# Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media
+# Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media
 
 Code repository for the paper:
 
-> Annett Heft, Juni Schindler, Kilian Buehling, Curd Benjamin Knüpfer.
-> *Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media.*
-> [DOI to be added]
+> Annett Heft, Juni Schindler, Kilian Buehling, Curd Benjamin Knüpfer (2026). Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media. *The International Journal of Press/Politics*, 0(0). DOI: [10.1177/19401612261505959](https://doi.org/10.1177/19401612261505959)
 
 ---
 
