@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/github/1254249753.svg)](https://doi.org/10.5281/zenodo.25544812)
+
+
 # Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media
 
 Code repository for the paper:
