@@ -1,3 +1,5 @@
+/figures
+
 # system files
 .DS_Store
 
@@ -13,6 +15,8 @@ __pycache__/
 # large computed outputs
 /results/distance
 /results/graphs 
+/results/ms/*
+!/results/ms/alt_leg_data_v1_all-mpnet-base-v2_mean_cknn-k14-delta1.1-mst_ms-1min2max300n-leiden_topics_top10.pkl
 
 # co-author provided topic labels
-/results/topic_labels
+/results/topics/labels
